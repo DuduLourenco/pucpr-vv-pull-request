@@ -1,5 +1,5 @@
 def is_prime(numero):
-    if numero <=1:
+    if numero <= 1:
         return False
     
     for i in range(2, numero):
